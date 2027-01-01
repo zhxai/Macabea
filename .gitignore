@@ -1,0 +1,14 @@
+# Build outputs
+/build/
+/dist/
+/temp/
+/out/
+/.vs/
+/.vscode/
+/cmake-build-*/
+*.user
+*.log
+*.pdb
+*.ilk
+*.obj
+*.o
